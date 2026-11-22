@@ -4,16 +4,37 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shop — Sidestep Studio</title>
-<meta name="description" content="Astro-inspired t-shirts and prints from Sidestep Studio — coming soon.">
+<meta name="description" content="Meridian Flip t-shirts by an actual astrophotographer — heavyweight tees, printed to order, free US shipping.">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="stylesheet" href="/css/style.css">
+<style>
+.shop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin-top:28px}
+.shop-item{display:block;text-decoration:none;color:inherit}
+.shop-item img{width:100%;height:auto;border-radius:12px;display:block;background:#fff}
+.shop-item h3{margin:14px 0 4px;font-size:1.1rem;color:#fff}
+.shop-item p{margin:0;color:var(--muted);font-size:.95rem}
+.shop-btn{display:inline-block;margin-top:32px;padding:12px 22px;border-radius:999px;background:var(--accent);color:#0a0c12;font-weight:700;text-decoration:none}
+</style>
 </head>
 <body>
 <header><div class="container"><a class="logo" href="/">Sidestep<span>Studio</span></a><nav></nav></div></header>
-<div class="container" style="padding-top:56px;padding-bottom:80px;max-width:720px;">
+<div class="container" style="padding-top:56px;padding-bottom:80px;max-width:900px;">
   <p class="section-label">Shop</p>
-  <h2 style="font-size:1.9rem;font-weight:800;margin-bottom:14px;">Merch — coming soon</h2>
-  <p style="color:var(--muted);line-height:1.7;">Astro-inspired t-shirt designs and prints are on the way. Follow <a href="https://instagram.com/see_theshow" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;">@see_theshow</a> to hear when they drop.</p>
+  <h2 style="font-size:1.9rem;font-weight:800;margin-bottom:14px;">Meridian Flip</h2>
+  <p style="color:var(--muted);line-height:1.7;">The moment the mount swings the scope to the other side of the pier. Front reads MERIDIAN, back reads FLIP, and the telescope flips sides. Drawn from my own rig. Heavyweight tees, printed to order, free US shipping.</p>
+  <div class="shop-grid">
+    <a class="shop-item" href="https://www.etsy.com/listing/4623193531" target="_blank" rel="noopener">
+      <img src="/assets/shop/mflip_black_back.jpg" alt="Meridian Flip t-shirt, faded black, back print: red telescope under the Pleiades over the word FLIP" loading="lazy" width="794" height="794">
+      <h3>Faded Black / Navy</h3>
+      <p>Heavyweight garment-dyed tee · $42</p>
+    </a>
+    <a class="shop-item" href="https://www.etsy.com/listing/4623192521" target="_blank" rel="noopener">
+      <img src="/assets/shop/mflip_ivory_back.jpg" alt="Meridian Flip t-shirt, ivory, back print: red telescope under the Pleiades over the word FLIP" loading="lazy" width="794" height="794">
+      <h3>Ivory / White</h3>
+      <p>Heavyweight Comfort Colors tee · $42</p>
+    </a>
+  </div>
+  <a class="shop-btn" href="https://www.etsy.com/shop/MeridianFlipWear" target="_blank" rel="noopener">Visit the shop on Etsy →</a>
 </div>
 <script src="/js/site.js" defer></script>
 </body>
