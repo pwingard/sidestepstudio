@@ -14,7 +14,6 @@
   var SOCIAL = [
     { t: 'Instagram', href: 'https://instagram.com/see_theshow' },
     { t: 'X',         href: 'https://x.com/see_theshow' },
-    { t: 'Facebook',  href: 'https://facebook.com/seetheshow87' },
     { t: 'YouTube',   href: 'https://www.youtube.com/@See_theShow' }
   ];
 
